@@ -1,0 +1,163 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+	background:white;
+}
+
+/* Sidebar Container */
+.sidebar {
+    width: 200px; /* Adjust width as needed */
+    background: #2c3e50; /* Gradient background from pink to orange */
+    position: fixed;
+    color: #ffffff; /* White text color */
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box; /* Ensure padding is included in the width */
+    text-align: center; /* Center the text inside the sidebar */
+}
+
+/* Sidebar List */
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 110px;
+    display: flex;
+    flex-direction: column; /* Align items vertically */
+    align-items: center; /* Center items horizontally */
+}
+
+/* Sidebar List Items */
+.sidebar ul li {
+    margin: 15px 0; /* Spacing between items */
+    font-weight: bold;
+    font-family: 'Georgia', serif; /* Stylish font style */
+}
+
+/* Sidebar Links */
+.sidebar ul li a {
+    color: #ffffff; /* White text color */
+    text-decoration: none;
+    display: block; /* Ensure links take up full width */
+    padding: 12px 20px; /* Padding for better click area */
+    border-radius: 25px; /* Rounded corners for a button-like appearance */
+    transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease; /* Smooth transition effects */
+    background-color: #ff5722; /* Base background color for links */
+}
+
+/* Hover Effect for Links */
+.sidebar ul li a:hover {
+    background-color: #ff7043; /* Slightly lighter orange on hover */
+    color: #ffffff; /* Ensure text color stays white on hover */
+    transform: scale(1.05); /* Slightly enlarge link on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Add a shadow for a lift effect */
+}
+
+/* Active Link Styling */
+.sidebar ul li a.active {
+    background-color: #00bcd4; /* Bright cyan color for the active link */
+    color: #ffffff; /* White text color */
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; /* Full width of the viewport */
+    background: purple; /* Ensure background is solid to avoid text overlap */
+    z-index: 1000; /* Ensure it stays above other content */
+    padding: 10px 0; /* Adjust as needed */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Adds a shadow for better separation */
+}
+
+.main-content {
+    margin-left: 200px;
+    padding: 20px;
+    padding-top: 80px; /* Adjust based on the header height */
+    background: #f4f4f4; /* Adjust as needed */
+}
+.heade {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+} 
+
+
+
+/* Container for the table to control its height and width */
+.table-container {
+    max-height: 500px; /* Set a maximum height for the table container */
+    overflow-y: auto; /* Enable vertical scrolling if content exceeds the height */
+    margin: 20px auto; /* Center the table container */
+    width: 90%; /* Ensure it fits within the main content */
+}
+
+/* Table styling within .main-content */
+.table-container table {
+    width: 100%; /* Full width of the container */
+    border-collapse: collapse;
+    border-radius: 12px; /* Rounded corners for a modern look */
+    overflow: hidden; /* Hide overflow to maintain rounded corners */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Soft shadow for floating effect */
+}
+
+/* Header cell styling */
+.table-container th {
+    background: linear-gradient(135deg, #8e24aa, #b39ddb); /* Gradient from purple to light purple */
+    color: #ffffff; /* White text color */
+    padding: 15px 20px; /* Padding */
+    font-size: 16px; /* Font size */
+    text-align: center; /* Center text */
+    font-weight: bold; /* Bold text */
+    text-transform: uppercase; /* Uppercase text */
+    border-bottom: 2px solid #7b1fa2; /* Darker border bottom */
+}
+
+/* Data cell styling */
+.table-container td {
+    padding: 12px 15px; /* Padding */
+    border: 1px solid #ddd; /* Light gray border */
+    text-align: center; /* Center text */
+    position: relative; /* Position for potential overlay effects */
+    background: pink; /* Light background color */
+}
+
+/* Alternating row colors */
+.table-container tr:nth-child(even) {
+    background: #e1bee7; /* Light purple for even rows */
+}
+
+.table-container tr:nth-child(odd) {
+    background: #d1c4e9; /* Light lavender for odd rows */
+}
+
+/* Hover effect for rows */
+.table-container tr:hover {
+    background: #c5cae9; /* Light blue-gray background on hover */
+    transition: background 0.3s ease; /* Smooth transition */
+}
+
+/* Link styling within the table */
+.table-container a {
+    color: #ab47bc; /* Vibrant purple for links */
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    padding: 5px 10px; /* Padding for clickable area */
+    border-radius: 5px; /* Rounded corners for links */
+    background: rgba(0, 0, 0, 0.1); /* Light background for links */
+    transition: background 0.3s ease, color 0.3s ease; /* Smooth transitions */
+}
+
+.table-container a:hover {
+    background: #ab47bc; /* Darker purple background on hover */
+    color: #ffffff; /* White text color on hover */
+}
+
+
+
+
+	
+	</style>

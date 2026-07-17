@@ -1,0 +1,350 @@
+/* sidebar_topbar_footer.css */
+/* topbar */
+
+	
+	
+	
+	
+.navbar-brand {
+    margin-left: 10px; /* Ensures no margin on the left */
+    padding-left: 10px;
+}
+
+.topbar-box {
+    width: 100%;
+    max-width: 1400px;
+    height: 60px;
+	background-size:1100px 60px;
+	background-repeat:no-repeat;
+	background-Position:center;
+	
+	background-image:url('../images/hailetop.PNG');
+    background-color: #007bff;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    border-radius: 0px;
+    box-shadow: 0 4px 12px rgba(255,255, 255, 0);
+    padding: 0 80px;
+    display: flex;
+    align-items: center; /* Align content vertically */
+    justify-content: space-between; /* Space out content */
+}
+
+/* Corner Gradient Effect */
+.topbar-box:before, .topbar-box:after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(45deg, #ff0000, #ff7373);
+    border-radius: 50%;
+}
+
+/* Top-left Corner */
+.topbar-box:before {
+    top: -10px;
+    left: -10px;
+	
+}
+
+/* Bottom-right Corner */
+.topbar-box:after {
+    bottom: -10px;
+    right: -10px;
+}
+
+
+
+.profile-picture {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #ff0000;
+	margin-left:1090px;
+}
+
+/* Media Queries */
+
+/* Tablets and below */
+@media (max-width: 768px) {
+    .topbar-box {
+        height: 50px;
+        padding: 0 40px;
+    }
+    .navbar-title {
+        font-size: 1em;
+    }
+    .profile-picture {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+    .topbar-box {
+        padding: 0 20px;
+        height: 45px;
+        justify-content: center; /* Center content */
+    }
+    .navbar-title {
+        font-size: 0.9em;
+        text-align: center;
+        margin-left: 0; /* Remove left margin */
+		
+    }
+    .profile-picture {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(180deg, #343a40, #212529);
+    min-height: 100vh;
+    width: 200px;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    padding-top: 20px;
+    z-index: 999;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+/* Collapsed Sidebar */
+.sidebar-collapsed {
+    width: 60px; /* Adjusted width for better usability on smaller screens */
+}
+
+/* Sidebar Links */
+.sidebar .nav-link {
+    color: #ddd;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 5px 10px;
+    transition: all 0.3s;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar .nav-link i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.sidebar-collapsed .nav-link {
+    padding-left: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+.sidebar-collapsed .nav-link i {
+    margin-right: 0;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Hamburger Icon */
+.sidebar .hamburger-icon {
+    text-align: right;
+    padding-right: 20px;
+    cursor: pointer;
+    font-size: 24px;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.sidebar-collapsed .hamburger-icon {
+    padding-right: 10px;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .sidebar {
+        width: 60px; /* Narrower sidebar on smaller devices */
+        overflow: visible;
+    }
+
+    .sidebar .nav-link {
+        font-size: 14px; /* Slightly smaller font */
+        padding: 8px 15px; /* Adjust padding */
+    }
+
+    .sidebar-collapsed {
+        width: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%; /* Sidebar takes full width on small devices */
+        height: auto;
+        top: 0;
+        position: relative; /* Positioning changes to avoid overlapping content */
+        z-index: 1000;
+    }
+
+    .sidebar-collapsed {
+        width: 100%;
+    }
+
+    .sidebar .nav-link {
+        padding: 10px 15px;
+        font-size: 16px; /* Restore font size for readability */
+        text-align: center; /* Center align text on small screens */
+		
+    }
+}
+
+@media (max-width: 576px) {
+    .sidebar {
+        display: none; /* Hide sidebar on extra small devices */
+    }
+
+    .sidebar-collapsed {
+        display: none; /* Hide collapsed sidebar on extra small devices */
+    }
+}
+
+
+
+/* Main Content */
+.main-content {
+    margin-left: 200px; /* Space for the sidebar */
+    padding: 20px;
+    padding-top: 80px;
+    background: #f4f4f4;
+    min-height: calc(100vh - 60px); /* Full height minus the topbar */
+    transition: all 0.3s ease;
+}
+
+/* Main Content when Sidebar is Collapsed */
+.main-content-collapsed {
+    margin-left: 60px; /* Adjust margin when the sidebar is collapsed */
+}
+
+/* Responsive Styling for Main Content */
+@media (max-width: 992px) {
+    .main-content {
+        margin-left: 60px; /* Adjust for narrower sidebar on tablets */
+        padding-top: 70px; /* Reduce padding on smaller screens */
+    }
+
+    .main-content-collapsed {
+        margin-left: 60px; /* Same margin for collapsed sidebar on tablets */
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 0px; /* No sidebar margin on mobile devices */
+        padding: 15px; /* Adjust padding for smaller screens */
+        padding-top: 70px; /* Align with the top bar */
+    }
+
+    .main-content-collapsed {
+        margin-left: 0px; /* No margin for collapsed sidebar on mobile devices */
+    }
+}
+
+@media (max-width: 576px) {
+    .main-content {
+        padding: 10px; /* Further reduce padding for extra small devices */
+        padding-top: 60px; /* Ensure content is not hidden by the topbar */
+    }
+}
+
+/* Success and Error Messages */
+.message {
+    margin: 20px 0;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Style for Search Bar in the Main Content */
+.search-bar {
+    position: absolute;
+    top: 40px; /* Position below the time display */
+    right: 50px; /* Align to the right */
+    padding: 5px;
+    width: 200px; /* Adjust width as needed */
+    border-radius: 5px;
+    border: 1px solid #ccc; /* Simple border */
+    margin-top: 120px;
+}
+
+/* Responsive Styling for Search Bar */
+@media (max-width: 768px) {
+    .search-bar {
+        width: 150px; /* Reduce width on mobile devices */
+        right: 20px; /* Adjust positioning */
+        top: 60px; /* Align with the main content */
+        margin-top: 0px; /* Remove extra margin */
+    }
+}
+
+@media (max-width: 576px) {
+    .search-bar {
+        width: 100%; /* Full width on extra small devices */
+        left: 0;
+        right: 0;
+        top: 60px; /* Align with main content */
+        margin-top: 0px;
+        padding: 10px; /* Adjust padding */
+    }
+}
+/* end of main content*/
+
+
+/* Footer */
+.footer {
+    background-color: #343a40; /* Dark background */
+    color: #ddd; /* Light text color */
+    text-align: center; /* Centered text */
+    padding: 20px 0; /* Vertical padding */
+    position: fixed; /* Fixed position at the bottom */
+    bottom: 0;
+    width: 100%; /* Full width */
+    z-index: 999; /* Ensure it's above other content */
+    transition: all 0.3s ease; /* Smooth transition for changes */
+	height:20px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .footer {
+        padding: 8px 0; /* Slightly reduce padding on smaller screens */
+        font-size: 14px; /* Adjust font size for readability */
+    }
+}
+
+@media (max-width: 576px) {
+    .footer {
+        padding: 6px 0; /* Further reduce padding for extra small devices */
+        font-size: 12px; /* Smaller font size for very small screens */
+    }
+}

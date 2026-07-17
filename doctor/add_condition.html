@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Patient Condition</title>
+    <link rel="stylesheet" href="styles.css">
+	<style>
+	
+	/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+button {
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+	
+	</style>
+	<script>
+	
+	
+	// scripts.js
+function addRow() {
+    var table = document.getElementById("conditionTable").getElementsByTagName('tbody')[0];
+    var newRow = table.insertRow();
+
+    newRow.innerHTML = `
+        <td><input type="text" name="patient[]" required></td>
+        <td><input type="date" name="date[]" required></td>
+        <td><input type="text" name="nurseid[]" required></td>
+        <td><input type="text" name="hour[]" required></td>
+        <td><input type="text" name="condition[]" required></td>
+        <td><button type="button" onclick="removeRow(this)">Remove</button></td>
+    `;
+}
+
+function removeRow(button) {
+    var row = button.parentNode.parentNode;
+    row.parentNode.removeChild(row);
+}
+
+	</script>
+</head>
+<body>
+    <h1>Add Patient Condition</h1>
+    <form id="conditionForm" action="add_condition.php" method="post">
+        <table id="conditionTable">
+            <thead>
+                <tr>
+                    <th>Patient ID</th>
+                    <th>Date</th>
+                    <th>Nurse ID</th>
+                    <th>Hour</th>
+                    <th>Condition</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="text" name="patient[]" required></td>
+                    <td><input type="date" name="date[]" required></td>
+                    <td><input type="text" name="nurseid[]" required></td>
+                    <td><input type="text" name="hour[]" required></td>
+                    <td><input type="text" name="condition[]" required></td>
+                    <td><button type="button" onclick="removeRow(this)">Remove</button></td>
+                </tr>
+            </tbody>
+        </table>
+        <button type="button" onclick="addRow()">Add Another Condition</button>
+        <button type="submit">Save Conditions</button>
+    </form>
+    <script src="scripts.js"></script>
+</body>
+</html>

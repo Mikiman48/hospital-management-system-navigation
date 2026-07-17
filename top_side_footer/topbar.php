@@ -1,0 +1,21 @@
+<!-- topbar.php -->
+<nav class="navbar navbar-expand-lg navbar-dark topbar-box">
+    <a class="navbar-brand" href="#">
+        <img src="../images/log.png" width="40" height="40" alt="Logo">
+    </a>
+ 
+    <ul class="navbar-nav ml-auto">
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <img src="../images/doctor.jpeg" alt="Profile Picture" class="profile-picture">
+                <?php echo htmlspecialchars($doctor_firstname); ?>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+               
+                <a class="dropdown-item" href="settings.php">Settings</a>
+                <a class="dropdown-item" href="../logout.php">Logout</a>
+            </div>
+        </li>
+    </ul>
+</nav>
+

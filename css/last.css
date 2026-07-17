@@ -1,0 +1,100 @@
+/* Header styling */
+#header {
+    background-color: #333; /* Dark background */
+    padding: 15px 0;
+    position: relative;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo styling */
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+/* Main menu links */
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-nav li {
+    margin: 0 15px;
+}
+
+.navbar-nav li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.navbar-nav li a:hover {
+    color: #00aaff; /* Change color on hover */
+}
+
+/* Social and contact icons */
+.social-nav {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.social-nav li {
+    margin-left: 20px;
+}
+
+.social-nav li a {
+    color: #fff;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.social-nav li a i {
+    margin-right: 5px;
+    font-size: 20px;
+}
+
+.social-nav li a:hover {
+    color: #00aaff; /* Change icon color on hover */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    #main-menu .navbar-nav {
+        display: none; /* Hide menu on small screens */
+    }
+
+    .navbar-bar {
+        display: block;
+        background-color: #fff;
+        width: 30px;
+        height: 2px;
+        margin: 5px 0;
+    }
+
+    #mobile-menu {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+@media (min-width: 769px) {
+    #mobile-menu {
+        display: none; /* Hide mobile menu on large screens */
+    }
+}

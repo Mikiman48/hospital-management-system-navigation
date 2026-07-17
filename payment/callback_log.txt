@@ -1,0 +1,9 @@
+Request method used: GET
+Array
+(
+)
+Response from API: 
+Request method used: GET
+Array
+(
+)

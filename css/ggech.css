@@ -1,0 +1,104 @@
+
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+ footer {
+  background-color: #f2f2f2;
+  color: #333;
+  padding: 0.21rem;
+  text-align: center;
+   position: fixed;
+   bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+
+header {
+  background-color: #f2f2f2;
+  color: #333;
+
+  text-align: center;
+   position: fixed;
+     top: 0;
+  left: 0;
+  right: 0;
+  
+}
+
+
+
+.container {
+  display: flex;
+  flex-grow: 1;
+}
+
+.sidebar {
+  background-color: #2c3e50;
+
+  padding: 1rem;
+  width: 200px;
+  overflow-y: auto;
+  
+   position: fixed;
+  top: 5.2rem;
+  left: 0;
+  bottom:1rem
+  
+  
+}
+
+.sidebar ul {
+  list-style-type: none;
+}
+
+.sidebar li a {
+  display: block;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.sidebar li a.expandable {
+  position: relative;
+  padding-right: 30px;
+}
+
+.sidebar li a.expandable:after {
+  content: "\25B6";
+  position: absolute;
+  right: 10px;
+  transition: transform 0.3s;
+}
+
+.sidebar li a.expandable.expanded:after {
+  transform: rotate(90deg);
+}
+
+.sidebar .submenu {
+  display: none;
+  padding-left: 1rem;
+}
+
+.content {
+  flex-grow: 1;
+  padding: 1rem;
+    position: fixed;
+  top: 5.2rem;
+  left: 12rem;
+  bottom:1rem;
+  right: 0;
+  overflow-y: auto;
+ 
+}
